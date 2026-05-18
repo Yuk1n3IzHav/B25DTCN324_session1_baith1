@@ -1,0 +1,11 @@
+student_name = input('Nhập tên sinh viên: ')
+age = int(input('Nhập tuổi sinh viên: '))
+class_name = input('Nhập lớp: ')
+hometown = input('Nhập quê quán: ')
+python_score = float(input('Nhập điểm môn python: '))
+
+print(f'Xin chào, mình tên là {student_name}.')
+print(f'Năm nay mình {age} tuổi.')
+print(f'Mình học lớp {class_name}.')
+print(f'Quê của mình ở {hometown}.')
+print(f'Điểm Python của mình là {python_score}.')
